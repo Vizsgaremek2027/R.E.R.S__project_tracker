@@ -32,3 +32,9 @@
 * "TODO 5 sor hozzáadva", 2026 Nov 19, LI
 * "Mérőórák komponens hozzáadva", 2026 Nov 21, SZB
 * "Az admin az adminfelületet látja, hozzá lett adva a meterService, adminmeters komponens, lábléc igazítva", 2026 Nov 27, LI
+* "Admin egy felhasználót kap és látja az előzményeket és még jelenlegi elfogadását vagy elutasítást is csak akkor küldhet az admin, amint meg indokolja. A felhasználó viszont most már képeket is csatolhat a mérőóráról", 2026 Dec 9, LI
+* "service.ts fájlok egy közös mappába helyezve", 2026 Dec 10, LI
+* "Mérőórák: kötelező kép, automatikus liter, közlemények oldal, service mappa", 2026 Dec 10, LI
+* "Sweetalert hozzáadva az adminmeters.component.html és .component.ts fájlokhoz", 2026 Dec 13, SZB
+* "profil komponens létrehozva és route-olva, hamburger menü létrehozva", 2026 Dec 17, LI
+* "", 2026 Dec 17, LI
